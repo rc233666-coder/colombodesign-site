@@ -8,8 +8,8 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Landing pages e sites sob medida para profissionais liberais e empresas. Design exclusivo, rápido no celular e pronto para vender. Fale com o designer pelo WhatsApp.">
 <meta name="theme-color" content="#0F1A17">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="canonical" href="https://colombodesign.com.br/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
@@ -22,6 +22,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Colombo Design","url":"https://colombodesign.com.br/","description":"Criação de sites e landing pages sob medida para profissionais liberais e empresas.","telephone":"+55 51 99897-4961","areaServed":"BR","image":"https://colombodesign.com.br/og.jpg"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Quanto custa um site?","acceptedAnswer":{"@type":"Answer","text":"Landing page a partir de R$ 500, página profissional a partir de R$ 400 e site institucional a partir de R$ 900. O valor final depende do conteúdo e do número de páginas, e você recebe o valor fechado na proposta, antes de qualquer trabalho começar. Redesenho e manutenção são sob consulta."}},{"@type":"Question","name":"Vou pagar mensalidade?","acceptedAnswer":{"@type":"Answer","text":"Não para mim. Na maioria dos projetos a hospedagem é gratuita, e o único custo recorrente é o domínio (.com.br custa cerca de R$ 40 por ano, pago direto ao Registro.br)."}},{"@type":"Question","name":"Em quanto tempo o site fica pronto?","acceptedAnswer":{"@type":"Answer","text":"Uma landing page fica pronta de 3 a 7 dias, uma página profissional de 5 a 7 dias e um site institucional de 5 a 10 dias. O prazo começa a contar quando recebo seus textos, fotos e logotipo, ou quando combinamos que eu os produza."}},{"@type":"Question","name":"Não tenho textos nem fotos. E agora?","acceptedAnswer":{"@type":"Answer","text":"Sem problema. Eu escrevo os textos a partir de uma conversa com você e posso usar imagens profissionais de bancos licenciados até você ter fotos próprias."}},{"@type":"Question","name":"Consigo alterar o site depois?","acceptedAnswer":{"@type":"Answer","text":"Sim. Os primeiros 30 dias de ajustes estão inclusos. Depois disso, você pode pedir alterações pontuais ou contratar a manutenção mensal."}},{"@type":"Question","name":"O site fica no meu nome?","acceptedAnswer":{"@type":"Answer","text":"Fica. O domínio é registrado no seu CPF ou CNPJ e você recebe todos os acessos. O site é seu, sem amarras."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap">
@@ -923,7 +924,7 @@ footer{border-top:1px solid var(--line);padding-block:36px 48px;font-size:14px;c
         <div class="final-cta">
           <a class="btn btn-wa" data-wa="geral" href="#"><svg><use href="#wa"/></svg>Falar com o designer</a>
           <p class="num">(51) 99897-4961</p>
-          <p class="fine">Ao clicar, você abre uma conversa no WhatsApp. <a href="privacidade.html">Política de privacidade</a></p>
+          <p class="fine">Ao clicar, você abre uma conversa no WhatsApp. <a href="/privacidade">Política de privacidade</a></p>
         </div>
       </div>
     </div>
@@ -935,70 +936,21 @@ footer{border-top:1px solid var(--line);padding-block:36px 48px;font-size:14px;c
     <a class="logo" href="#topo">colombo<i></i><small>design</small></a>
     <span>Sites e landing pages sob medida · Atendimento em todo o Brasil</span>
     <span>© <span id="ano">2026</span> Colombo Design · colombodesign.com.br</span>
-    <span class="foot-links"><a href="privacidade.html">Política de privacidade</a><button type="button" id="cookie-prefs">Preferências de cookies</button></span>
+    <span class="foot-links"><a href="/privacidade">Política de privacidade</a><button type="button" id="cookie-prefs">Preferências de cookies</button></span>
   </div>
 </footer>
 
 <div class="cookie" id="cookie" role="dialog" aria-labelledby="cookie-t" hidden>
   <h2 id="cookie-t">Sua privacidade</h2>
-  <p>Uso cookies para medir visitas e anúncios, só se você permitir. Sem eles, o site funciona igual. Detalhes na <a href="privacidade.html">política de privacidade</a>.</p>
+  <p>Uso cookies para medir visitas e anúncios, só se você permitir. Sem eles, o site funciona igual. Detalhes na <a href="/privacidade">política de privacidade</a>.</p>
   <div class="cookie-btns"><button type="button" class="btn btn-ok" id="cookie-yes">Aceitar</button><button type="button" class="btn btn-ghost" id="cookie-no">Recusar</button></div>
 </div>
 
 <a class="fab" data-wa="geral" href="#" aria-label="Falar com o designer no WhatsApp"><svg><use href="#wa"/></svg><span>Falar com o designer</span></a>
 
+<script src="/assets/site.js"></script>
 <script>
 (function(){
-  var numero = "5551998974961";
-  var msgs = {
-    geral: "Olá! Vim pelo site da Colombo Design e quero um site profissional para o meu negócio. Pode me contar como funciona?",
-    landing: "Olá! Tenho interesse em uma landing page de vendas. Pode me passar um orçamento?",
-    institucional: "Olá! Quero um site institucional para minha empresa. Pode me passar um orçamento?",
-    profissional: "Olá! Sou profissional liberal e quero uma página profissional. Pode me passar um orçamento?",
-    redesenho: "Olá! Já tenho um site e quero renovar o visual. Pode me ajudar?"
-  };
-  document.querySelectorAll("[data-wa]").forEach(function(a){
-    var m = msgs[a.getAttribute("data-wa")] || msgs.geral;
-    a.href = "https://wa.me/" + numero + "?text=" + encodeURIComponent(m);
-    a.target = "_blank"; a.rel = "noopener";
-  });
-  var y = document.getElementById("ano"); if (y) y.textContent = new Date().getFullYear();
-  // Consentimento (LGPD) e medição. Cole os IDs abaixo para ativar; sem ID, nada é carregado.
-  var TRACK = { ga4: "", metaPixel: "" };
-  var KEY = "cd-consent";
-  function getC(){ try { return localStorage.getItem(KEY); } catch(e){ return null; } }
-  function setC(v){ try { localStorage.setItem(KEY, v); } catch(e){} }
-  function loadTrackers(){
-    if (TRACK.ga4) {
-      var s = document.createElement("script"); s.async = true;
-      s.src = "https://www.googletagmanager.com/gtag/js?id=" + TRACK.ga4; document.head.appendChild(s);
-      window.dataLayer = window.dataLayer || [];
-      window.gtag = function(){ window.dataLayer.push(arguments); };
-      gtag("js", new Date()); gtag("config", TRACK.ga4);
-    }
-    if (TRACK.metaPixel) {
-      !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");
-      fbq("init", TRACK.metaPixel); fbq("track", "PageView");
-    }
-  }
-  var box = document.getElementById("cookie");
-  function show(){ if (box) box.hidden = false; }
-  function hide(){ if (box) box.hidden = true; }
-  var c = getC();
-  if (c === "yes") loadTrackers();
-  if (!c || location.hash === "#cookies") show();
-  var yes = document.getElementById("cookie-yes"), no = document.getElementById("cookie-no"), pr = document.getElementById("cookie-prefs");
-  if (yes) yes.addEventListener("click", function(){ setC("yes"); hide(); loadTrackers(); });
-  if (no) no.addEventListener("click", function(){ setC("no"); hide(); });
-  if (pr) pr.addEventListener("click", show);
-  document.querySelectorAll("[data-wa]").forEach(function(a){
-    a.addEventListener("click", function(){
-      if (getC() !== "yes") return;
-      if (window.gtag) gtag("event", "whatsapp_click", { origem: a.getAttribute("data-wa") });
-      if (window.fbq) fbq("track", "Contact");
-    });
-  });
-
   // Telas do portfólio: escala o desenho de 1000px (ou 390px) para a moldura e calcula quanto rolar
   function fit(){
     document.querySelectorAll(".screen").forEach(function(sc){

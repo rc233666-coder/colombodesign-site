@@ -29,3 +29,17 @@ No fim do `index.html`, altere a linha `var numero = "5551998974961";`. O format
 Publicação automática: cada envio para a branch main é publicado pela Cloudflare.
 
 
+
+## Blog
+
+Os posts ficam em `blog/*.md` (use `blog/_modelo.md` como ponto de partida; arquivos que começam com `_` e posts com `draft: true` não são publicados). Para gerar as páginas:
+
+```
+node scripts/build-blog.mjs
+```
+
+O script cria `public/blog/` (lista, posts e `feed.xml`) e atualiza o `public/sitemap.xml`. Os arquivos gerados vão para o Git junto com o post, então a Cloudflare continua publicando sem build. Cookies, medição e botões de WhatsApp de todas as páginas vêm de `public/assets/site.js`; o visual do blog, de `public/assets/blog.css`.
+
+## Medição
+
+Em `public/assets/site.js`, cole o ID do GA4 (`G-XXXXXXX`) em `TRACK.ga4` (e o do Meta Pixel, se for usar). Eles só carregam depois do "Aceitar" nos cookies.
