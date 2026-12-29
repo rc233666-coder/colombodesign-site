@@ -50,5 +50,10 @@
       if (window.fbq) fbq("track", "Contact");
     });
   });
-
+  // Menu do celular: fecha ao escolher um item, tocar fora ou apertar Esc.
+  var mn = document.querySelector(".mnav");
+  if (mn) {
+    document.addEventListener("click", function(e){ if (mn.open && (!mn.contains(e.target) || e.target.closest("nav a"))) mn.open = false; });
+    document.addEventListener("keydown", function(e){ if (e.key === "Escape" && mn.open) { mn.open = false; mn.querySelector("summary").focus(); } });
+  }
 })();
