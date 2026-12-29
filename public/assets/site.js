@@ -16,7 +16,7 @@
   });
   var y = document.getElementById("ano"); if (y) y.textContent = new Date().getFullYear();
   // Consentimento (LGPD) e medição. Cole os IDs abaixo para ativar; sem ID, nada é carregado.
-  var TRACK = { ga4: "", metaPixel: "" };
+  var TRACK = { ga4: "G-9EF893T5YH", metaPixel: "" };
   var KEY = "cd-consent";
   function getC(){ try { return localStorage.getItem(KEY); } catch(e){ return null; } }
   function setC(v){ try { localStorage.setItem(KEY, v); } catch(e){} }

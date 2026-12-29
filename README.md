@@ -42,4 +42,4 @@ O script cria `public/blog/` (lista, posts e `feed.xml`) e atualiza o `public/si
 
 ## Medição
 
-Em `public/assets/site.js`, cole o ID do GA4 (`G-XXXXXXX`) em `TRACK.ga4` (e o do Meta Pixel, se for usar). Eles só carregam depois do "Aceitar" nos cookies.
+O ID do GA4 (`G-9EF893T5YH`) já está em `TRACK.ga4` no `public/assets/site.js`. O Meta Pixel, se for usado, entra em `TRACK.metaPixel`. Ambos só carregam depois do "Aceitar" nos cookies.
