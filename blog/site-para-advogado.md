@@ -2,7 +2,6 @@
 title: Site para advogado: o que precisa ter e o que evitar
 description: O que um site de advogado precisa ter para passar confiança e gerar contatos, e o que o Provimento 205/2021 da OAB não deixa publicar. Com exemplos de texto.
 date: 2026-12-29
-draft: true
 ---
 Um bom site de advogado responde a quatro perguntas em poucos segundos: **quem é você, em que áreas atua, onde atende e como falar com você**. E faz isso com sobriedade, porque a publicidade na advocacia tem regra própria: o [Provimento 205/2021](https://www.oab.org.br/leisnormas/legislacao/provimentos/205-2021) e o [Código de Ética e Disciplina](https://www.oab.org.br/leisnormas/legislacao/resolucoes/02-2015) da OAB.
 
