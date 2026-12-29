@@ -1,8 +1,7 @@
 ---
 title: Quanto custa criar um site profissional?
 description: Veja quanto custa um site profissional no Brasil, o que faz o preço subir ou descer, quais gastos continuam depois e o que perguntar antes de fechar.
-date: 2026-12-30
-draft: true
+date: 2026-12-29
 ---
 No Brasil, um site simples feito por um profissional costuma custar **de R$ 500 a R$ 3.000**, e um site institucional com várias páginas, **de R$ 3.000 a R$ 18.000**. São as faixas de referência publicadas pela [InfinitePay](https://www.infinitepay.io/blog/quanto-custa-criar-um-site) em 2026. A [Hostinger](https://www.hostinger.com/br/tutoriais/quanto-custa-fazer-um-site/) fala em R$ 1.000 a R$ 10.000 para um site simples com design profissional.
 
