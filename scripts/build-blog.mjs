@@ -33,7 +33,7 @@ const fmtDate = (d) => new Intl.DateTimeFormat("pt-BR", { dateStyle: "long", tim
 function inline(t) {
   const codes = [];
   t = t.replace(/`([^`]+)`/g, (_, c) => { codes.push(c); return `\u0000${codes.length - 1}\u0000`; });
-  t = esc(t);
+  t = esc(t).replace(/R\$ (?=\d)/g, "R$$\u00a0"); // valor não quebra de linha
   t = t.replace(/!\[([^\]]*)\]\(([^)\s]+)\)/g, (_, a, u) => `<img src="${u}" alt="${a}" loading="lazy" decoding="async">`);
   t = t.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, a, u) => {
     const ext = /^https?:\/\//.test(u) && !u.startsWith(SITE);
@@ -76,7 +76,7 @@ function markdown(src) {
       const head = row(l); i += 2;
       const body = [];
       while (i < lines.length && /^\|.+\|$/.test(lines[i].trim())) body.push(row(lines[i++]));
-      out.push(`<table><thead><tr>${head.map((c) => `<th>${inline(c)}</th>`).join("")}</tr></thead><tbody>${body.map((r) => `<tr>${r.map((c) => `<td>${inline(c)}</td>`).join("")}</tr>`).join("")}</tbody></table>`);
+      out.push(`<div class="tw"><table><thead><tr>${head.map((c) => `<th>${inline(c)}</th>`).join("")}</tr></thead><tbody>${body.map((r) => `<tr>${r.map((c) => `<td>${inline(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`);
       continue;
     }
     if ((m = l.match(/^!\[([^\]]*)\]\(([^)\s]+)\)\s*$/))) {
