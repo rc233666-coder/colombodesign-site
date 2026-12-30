@@ -1,7 +1,7 @@
 ---
 title: Por que meu site não aparece no Google?
 description: Descubra em dois minutos se o Google já conhece o seu site e veja, passo a passo, os motivos mais comuns para ele não aparecer e como resolver cada um.
-date: 2026-12-30
+date: 2026-11-28
 ---
 Quase sempre é um destes dois problemas: **o Google ainda não conhece o seu site**, ou conhece, mas **mostra outros antes**. A solução é bem diferente em cada caso, então o primeiro passo é descobrir qual é o seu.
 

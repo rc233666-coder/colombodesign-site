@@ -1,7 +1,7 @@
 ---
 title: Landing page ou site institucional: qual escolher?
 description: Entenda a diferença entre landing page e site institucional, em que situação cada um funciona melhor e como decidir em cinco perguntas, sem gastar à toa.
-date: 2026-12-30
+date: 2026-11-20
 ---
 **Escolha uma landing page** se você quer que o visitante faça uma única coisa, como chamar no WhatsApp depois de clicar em um anúncio. **Escolha um site institucional** se as pessoas precisam conhecer sua empresa, comparar serviços e encontrar você no Google por assuntos diferentes.
 

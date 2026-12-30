@@ -1,7 +1,7 @@
 ---
 title: Wix ou site sob medida: qual vale mais a pena?
 description: Comparação honesta entre criar o site no Wix e contratar um site sob medida: tempo, custo em três anos, Google, liberdade para sair e quando cada um compensa.
-date: 2026-12-30
+date: 2026-11-25
 ---
 Vou começar pelo que você já deve estar pensando: eu vendo sites sob medida, então tenho lado nessa conversa. Por isso, vou ser direto sobre quando o Wix **é** a melhor escolha, e deixar a conta para você fazer.
 
