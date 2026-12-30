@@ -2,7 +2,6 @@
 title: Site para arquiteto: portfólio que atrai clientes
 description: Como organizar um site de arquiteto que transforma visita em conversa, o que escrever em cada projeto e o que muda com a Resolução 286/2026 do CAU.
 date: 2026-12-30
-draft: true
 ---
 O erro mais comum em site de arquiteto é bonito: uma parede de fotos lindas, sem nenhuma palavra. Outro arquiteto admira. O cliente olha, gosta e sai sem saber **se você faz o tipo de projeto dele, na cidade dele, e como começa a conversa**.
 

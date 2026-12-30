@@ -2,7 +2,6 @@
 title: Site para médico: o que o CFM exige e permite
 description: O que mudou com a Resolução CFM 2.336/2023, o que um site de médico ou clínica precisa mostrar e como usar preço, fotos e depoimentos sem errar.
 date: 2026-12-30
-draft: true
 ---
 Desde março de 2024, o médico tem mais liberdade para divulgar o próprio trabalho. A [Resolução CFM 2.336/2023](https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2023/2336_2023.pdf) trata o site como um canal legítimo para **formar, manter ou ampliar a clientela** (art. 8º). Dá até para informar o valor da consulta.
 

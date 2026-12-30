@@ -2,7 +2,6 @@
 title: Site para contador: o que ter e o que diz o CFC
 description: O que colocar no site do seu escritório de contabilidade para atrair os clientes certos, com exemplos de texto e as regras de publicidade do CFC.
 date: 2026-12-30
-draft: true
 ---
 Trocar de contador dá medo. O empresário pensa nos impostos, nos prazos e nos documentos que podem se perder no caminho. Por isso, o site de um escritório de contabilidade tem uma função principal: **mostrar que a mudança é segura e que alguém vai responder quando ele precisar**.
 

@@ -2,7 +2,6 @@
 title: Site para psicólogo: o que ter e o que o CFP permite
 description: Como montar um site de psicólogo que acolhe e passa confiança, o que o CFP exige na divulgação e por que "valor social" e "desconto" devem ficar de fora.
 date: 2026-12-30
-draft: true
 ---
 Quem procura terapia costuma chegar ao site em um momento difícil, muitas vezes de madrugada e pelo celular. Essa pessoa não quer ser convencida. Ela quer saber **quem é você, como funciona o atendimento e se vai se sentir segura para falar**.
 
