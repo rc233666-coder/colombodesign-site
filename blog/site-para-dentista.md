@@ -2,7 +2,6 @@
 title: Site para dentista: o que ter e o que o CFO proíbe
 description: O que um site de dentista ou clínica precisa ter para gerar agendamentos, quando o antes e depois é permitido e o que o Código de Ética do CFO proíbe.
 date: 2026-12-30
-draft: true
 ---
 Quem procura um dentista na internet quer resolver três dúvidas antes de marcar: **se você trata o problema dele, se dá para confiar e como agendar**. Um bom site de dentista responde às três na primeira tela do celular.
 
